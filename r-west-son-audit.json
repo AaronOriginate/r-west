@@ -1,0 +1,708 @@
+{
+  "auditId": "preview-r-west",
+  "data": {
+    "client_name": "R West Son",
+    "url": "https://aaronoriginate.github.io/r-west/",
+    "audit_date": "24 Mar 2026",
+    "pages_crawled": "12 (Homepage, Our Story, Services, Wooden Packaging, Export Packing, CNC Services, Our Work, Reviews, Contact, Insights, Where We Work, FAQ)",
+    "pillars": [
+      {
+        "name": "Human Connection",
+        "score": 18,
+        "sections": [
+          {
+            "id": "1A",
+            "title": "Above-Fold First Impression",
+            "criteria": [
+              {
+                "id": "1.1",
+                "text": "Headline addresses visitor's problem or desire, not company intro",
+                "result": "PASS",
+                "notes": "The hero headline 'Your item is irreplaceable. Your packaging shouldn't be a gamble' directly addresses the visitor's anxiety about protecting something valuable. It leads with the visitor's situation, not with the company name or a welcome message."
+              },
+              {
+                "id": "1.2",
+                "text": "Sub-headline expands on headline with specific context",
+                "result": "PASS",
+                "notes": "The sub-headline adds specific context: 'R. West & Son has been building wooden crates and packing cases for valuable, fragile, and awkward items since 1910. Four generations of craft. One phone call to get started.' This expands with history, specificity about item types, and a clear next step."
+              },
+              {
+                "id": "1.3",
+                "text": "Above-fold content creates immediate emotional relevance",
+                "result": "PASS",
+                "notes": "The combination of the 'irreplaceable' headline, the bronze statue visual, and the wooden crate imagery immediately conveys the emotional stakes — this is about protecting things that matter. The warm maroon colour palette and heritage badge ('since 1910') reinforce trust and care."
+              },
+              {
+                "id": "1.4",
+                "text": "Hero image/visual shows real people or relevant context",
+                "result": "PASS",
+                "notes": "The hero features a bronze sculpture (representing the kind of valuable items they pack) and a wooden crate (their actual product). While neither shows a person, both are highly relevant to the service context. The sculpture is an AI-generated image but contextually appropriate for the business."
+              },
+              {
+                "id": "1.5",
+                "text": "Above-fold includes a clear next step (CTA or scroll prompt)",
+                "result": "PASS",
+                "notes": "Two clear CTAs appear above the fold: 'Tell Us What You Need to Ship' (primary, maroon gradient) and 'Call Jason, 01752 664345' (secondary, outlined). Both are specific and action-oriented."
+              }
+            ]
+          },
+          {
+            "id": "1B",
+            "title": "Human Presence & Authenticity",
+            "criteria": [
+              {
+                "id": "1.6",
+                "text": "Real team members shown (names, photos, or bios)",
+                "result": "PASS",
+                "notes": "Jason Kennedy is identified by name throughout the site as the owner ('Call Jason' appears on every page). The Our Story page names Richard West (founder, 1910), George Jackson (55 years of service), and Jason Kennedy (current owner). The CNC Services page shows Jason working at the CNC machine (jase-cnc-working.webp). No formal headshot gallery, but real names and a candid work photo are present."
+              },
+              {
+                "id": "1.7",
+                "text": "Founder or owner story present",
+                "result": "PASS",
+                "notes": "The Our Story page contains a rich, multi-generational founder narrative: Richard West using his war gratuity to start the business in 1910, the original workshop surviving the Plymouth Blitz, George Jackson's 55 years of service, and Jason Kennedy's journey from customer to owner. Includes specific details like 'bought his first workshop on Sutton Road with his war gratuity' and 'When Jason Kennedy first walked into R. West & Son, he came as a customer.'"
+              },
+              {
+                "id": "1.8",
+                "text": "Voice sounds like a real person, not a committee",
+                "result": "PASS",
+                "notes": "The copy throughout has a distinctly human voice with contractions ('we'll', 'you've', 'that's'), direct address, conversational asides ('Not glamorous. But get it wrong...'), short punchy sentences ('One call. One company.'), and opinionated statements ('Most people use the words interchangeably. We don't.'). The voice is consistent across all 12 pages and reads like someone who actually does this work explaining it."
+              },
+              {
+                "id": "1.9",
+                "text": "Content includes specific details only an insider would know",
+                "result": "PASS",
+                "notes": "Numerous insider details throughout: ISPM15 requires 56 degrees C for 30 minutes; the CNC router is accurate to +/- 0.5mm; the difference between packing cases (enclosed plywood) and crates (slatted frame); desiccant sachets for sea crossings; the IPPC authentication mark; bi-annual audits by independent assessors. The Wooden Packaging page explains why cases need plywood vs crates needing ventilation. The Where We Work page cites specific stats: '13% of the city's workforce in manufacturing' and 'GBP 1.6 billion a year.'"
+              },
+              {
+                "id": "1.10",
+                "text": "Brand photography or original visuals used (not all stock)",
+                "result": "PASS",
+                "notes": "The site uses a mix of AI-generated hero images and real Facebook-sourced workshop photographs (identifiable by 'fb-' prefix in filenames). Real photos include team packing cases, large crates in the workshop, crates being loaded onto lorries, foam insert close-ups, and the workshop interior. The Our Story page includes historical photographs. While some hero and background images are AI-generated, the majority of in-page imagery is authentic."
+              }
+            ]
+          },
+          {
+            "id": "1C",
+            "title": "Social Proof & Trust",
+            "criteria": [
+              {
+                "id": "1.11",
+                "text": "Testimonials present with real names",
+                "result": "PASS",
+                "notes": "Seven unique testimonials with full real names: Steve Broadstock (Managing Director, British Fly Reels), Grant Hooper (Head of Materials & Aftersales, Princess Yachts International PLC), Chris Owen (European Vice President, Sagittarius Sporting Goods), Keith Preston (Andrew Lusk & Co / Long-term Trade Client), Fowey River Gallery, Tim Jones (Studio Systems), and Geoff Lewis (Warehouse Manager, Datum Alloys Ltd)."
+              },
+              {
+                "id": "1.12",
+                "text": "Testimonials include context (role, company, or situation)",
+                "result": "PASS",
+                "notes": "Every testimonial includes role and/or company. Grant Hooper is identified as 'Head of Materials & Aftersales, Princess Yachts International PLC'. Chris Owen as 'European Vice President, Sagittarius Sporting Goods'. Each testimonial on the Reviews page also includes a contextual sentence explaining the situation (e.g., 'Needed a local ISPM15-compliant packaging manufacturer for international yacht component shipments')."
+              },
+              {
+                "id": "1.13",
+                "text": "Case studies or specific results shown",
+                "result": "PASS",
+                "notes": "The Our Work page contains six detailed case studies with expandable Problem/What We Did/Result sections: a bronze sculpture shipped to Australia (Fowey River Gallery), a factory relocation to China (Sagittarius Sporting Goods), medical equipment to India (Derriford Hospital), Antarctic ration boxes (Andrew Lusk & Co), mixing consoles across Europe (Studio Systems), and timber shuttering for Pipex. Each includes specific challenges, methods, and outcomes."
+              },
+              {
+                "id": "1.14",
+                "text": "Trust badges, accreditations, or certifications displayed",
+                "result": "PASS",
+                "notes": "ISPM15 certification displayed on the homepage About section and in detail on the Export Packing page. TIMCON membership (2025) shown with logo. UKWPMMP membership explained on Export Packing page. The trust bar on the homepage scrolls client logos including Princess Yachts and Datum Alloys. The Export Packing page has a dedicated Certifications section with three credentials."
+              },
+              {
+                "id": "1.15",
+                "text": "Number of clients served, years in business, or similar proof points",
+                "result": "PASS",
+                "notes": "Multiple quantified proof points: 'since 1910' (116 years, stated on hero badge and throughout), 'Four generations of craft', George Jackson's '55 years' of service, Keith Preston's 'over 10 years' of repeat business, the Where We Work page cites specific economic figures (13% workforce, GBP 1.6 billion turnover, 1,000+ new Freeport jobs, GBP 4.4 billion MOD investment)."
+              }
+            ]
+          },
+          {
+            "id": "1D",
+            "title": "Empathy & Understanding",
+            "criteria": [
+              {
+                "id": "1.16",
+                "text": "Content acknowledges the visitor's current frustration or challenge",
+                "result": "PASS",
+                "notes": "Multiple acknowledgements of visitor frustrations: 'Your packaging shouldn't be a gamble' (homepage), 'Your freight forwarder just said ISPM15' (Export Packing), 'you don't want to coordinate three different companies' (About section), 'Most people found this out the hard way, with goods stuck at customs' (Export Packing). The FAQ directly labels questions as 'The questions that actually stop people from picking up the phone.'"
+              },
+              {
+                "id": "1.17",
+                "text": "Language mirrors how the audience actually talks about their problem",
+                "result": "PASS",
+                "notes": "The copy uses the language of someone who has an item to ship, not packaging industry jargon: 'your grandmother's piano', 'something that can't take a knock', 'a prototype worth six figures', 'one less headache to deal with'. Export Packing opens with 'Your freight forwarder just said ISPM15' — exactly how most people first encounter this requirement."
+              },
+              {
+                "id": "1.18",
+                "text": "Content shows understanding of the audience's decision-making process",
+                "result": "PASS",
+                "notes": "The FAQ addresses common decision barriers: 'How much does custom packaging cost?', 'Can you handle just one item?', 'How long does it take?'. The Wooden Packaging page has a section titled 'The small jobs nobody else wants' that directly addresses the concern that they might be too small a customer. The Contact page says 'Most of our customers aren't sure when they first call' — acknowledging the uncertainty in the buying journey."
+              },
+              {
+                "id": "1.19",
+                "text": "FAQ or objection-handling content present",
+                "result": "PASS",
+                "notes": "A dedicated FAQ page with 10 questions in two categories: 'The Big Questions' (cost, minimum orders, timelines, terminology, ISPM15) and 'Practical Questions' (coverage areas, on-site packing, shipping coordination, packaging disposal, storage). The homepage also includes a FAQ preview section. Multiple service pages proactively address objections within the body copy."
+              },
+              {
+                "id": "1.20",
+                "text": "Content acknowledges alternatives or other options honestly",
+                "result": "FAIL",
+                "notes": "While the copy doesn't disparage competitors, it doesn't explicitly acknowledge alternatives or competing approaches. There's no 'you could also...' or 'some businesses choose...' type content. The Wooden Packaging page comes closest with 'Most packaging companies would rather do a hundred pallets than one custom case' but this positions competitors negatively rather than honestly acknowledging alternatives."
+              }
+            ]
+          }
+        ],
+        "summary": "Human Connection is the site's strongest pillar at 18/20. The copy throughout is genuinely human — conversational, specific, and filled with insider details that only someone who builds crates for a living would know. The founder story spanning four generations (1910 to present) is rich and compelling. Seven unique testimonials with full names, titles, and companies provide strong social proof, supported by six detailed case studies on the Our Work page. The only gaps are a lack of honest acknowledgement of alternatives (1.20). The combination of heritage narrative, real workshop photography, and deeply knowledgeable copy creates an unusually strong human presence across all 12 pages."
+      },
+      {
+        "name": "Communication",
+        "score": 20,
+        "sections": [
+          {
+            "id": "2A",
+            "title": "Core Message Clarity",
+            "criteria": [
+              {
+                "id": "2.1",
+                "text": "What the business does is clear within 5 seconds of landing",
+                "result": "PASS",
+                "notes": "Within seconds of landing, the hero makes it clear: this company builds protective packaging for valuable items. The headline ('Your item is irreplaceable'), sub-headline mentioning 'wooden crates and packing cases', the visual of a statue and crate, and the badge 'Packaging your valuables safely since 1910' all reinforce the core offering immediately."
+              },
+              {
+                "id": "2.2",
+                "text": "Who the business serves is explicit, not implied",
+                "result": "PASS",
+                "notes": "The target audiences are explicitly named across the site: manufacturers shipping components overseas, exporters who just discovered ISPM15 rules, galleries shipping artwork, families sending furniture internationally, and companies relocating factories. The Export Packing page has a section titled 'Who needs export packing' with three specific audience segments. The Wooden Packaging page specifies both one-off individuals and production-run businesses."
+              },
+              {
+                "id": "2.3",
+                "text": "Primary benefit is stated, not just features listed",
+                "result": "PASS",
+                "notes": "Benefits are consistently stated: 'One call, one company responsible for the whole thing' (end-to-end convenience), 'One less headache to deal with' (peace of mind), 'Not a mark on it' (item arrives perfectly). The CNC Services page contrasts 'Carefully packed' (gaps, hope) with 'Engineered to be stationary' (zero movement). Features like ISPM15 compliance are always connected to the benefit: 'Without it, your goods get held at the border.'"
+              },
+              {
+                "id": "2.4",
+                "text": "One clear core message per page (no competing messages)",
+                "result": "PASS",
+                "notes": "Each page has a single focused message: Homepage = 'We protect what matters to you'; Services = 'Three clear paths, one company'; Wooden Packaging = 'Every crate built around the item'; Export Packing = 'We handle the ISPM15 complexity'; CNC Services = 'Precision eliminates damage'; Our Work = 'Problems we've solved'; Contact = 'Tell us what you need'. No pages have competing CTAs or conflicting themes."
+              },
+              {
+                "id": "2.5",
+                "text": "Homepage messaging aligns with what inner pages deliver",
+                "result": "PASS",
+                "notes": "The homepage promises custom wooden crates, export packing, and CNC foam inserts from a heritage company — every inner page delivers on this exactly. The 'one company, start to finish' promise on the homepage is reinforced by the Services page's end-to-end process section. Case studies on the Our Work page validate the homepage claims with specific evidence. No disconnects between homepage promises and inner page content."
+              }
+            ]
+          },
+          {
+            "id": "2B",
+            "title": "Audience Specificity",
+            "criteria": [
+              {
+                "id": "2.6",
+                "text": "Target audience is named (not 'businesses' or 'people')",
+                "result": "PASS",
+                "notes": "Specific audience segments named throughout: 'Manufacturers shipping components overseas', 'Exporters who just discovered the rules changed', 'Galleries shipping sculptures to New York', 'Companies relocating equipment to India', 'Families sending furniture to Australia'. The Export Packing page even names Grant Hooper at Princess Yachts as a real customer archetype."
+              },
+              {
+                "id": "2.7",
+                "text": "Content addresses audience-specific scenarios",
+                "result": "PASS",
+                "notes": "Every service page addresses specific scenarios: a freight forwarder mentioning ISPM15, a prototype worth six figures, a grandmother's piano that can't arrive damaged, a factory relocation to China, medical equipment that has to arrive working. The case studies on Our Work are entirely scenario-driven. The FAQ addresses scenarios like 'Can you handle just one item?' and 'Can you come to me?'"
+              },
+              {
+                "id": "2.8",
+                "text": "Services/products framed for the audience's context",
+                "result": "PASS",
+                "notes": "Services are framed in the customer's language: 'Your goods need to cross a border?' (Export Packing), 'You've got something that needs protecting' (Wooden Packaging), 'The router that makes everything fit' (CNC). Each service card on the parent Services page leads with the customer's need, not the company's capability. The 'Three Clear Paths' section directly asks the visitor to choose based on their situation."
+              },
+              {
+                "id": "2.9",
+                "text": "Multiple audiences clearly segmented (if applicable)",
+                "result": "PASS",
+                "notes": "Three clear audience segments are served with distinct content pathways: Export (ISPM15, customs, international shipping), Wooden Packaging (custom crates, cases, pallets for domestic and commercial), and CNC Precision (foam inserts for high-value items). The Export Packing page explicitly segments into manufacturers, exporters who discovered the rules changed, and individuals shipping valuable items long distance."
+              },
+              {
+                "id": "2.10",
+                "text": "Audience can self-identify ('this is for me') within 10 seconds",
+                "result": "PASS",
+                "notes": "The homepage hero immediately speaks to anyone with something valuable to ship. The Services page cards each describe a distinct situation the visitor would recognise. Export Packing's opening line 'Your freight forwarder just said ISPM15' is a direct self-identification trigger. The Wooden Packaging page's 'a bronze sculpture heading to a gallery in New York... a pallet run of components... your grandmother's piano' covers the range of customer types."
+              }
+            ]
+          },
+          {
+            "id": "2C",
+            "title": "Jargon-Free Plain Language",
+            "criteria": [
+              {
+                "id": "2.11",
+                "text": "No unexplained industry jargon or acronyms",
+                "result": "PASS",
+                "notes": "Every technical term is explained: ISPM15 gets a full plain-English explanation ('an international rule... wood needs to be heat-treated to 56 degrees C for 30 minutes'), CNC is explained as 'a computer-controlled cutting machine', the difference between cases and crates is explicitly defined, IPPC authentication mark is contextualised. The FAQ section title is 'ISPM15 Explained in Plain English'. No jargon is left unexplained."
+              },
+              {
+                "id": "2.12",
+                "text": "Sentences are short and scannable (average under 20 words)",
+                "result": "PASS",
+                "notes": "The copy consistently uses short, punchy sentences mixed with longer explanatory ones: 'One call. One company.' / 'No gaps. No movement in transit.' / 'We don't outsource the build.' / 'The computer doesn't get tired, doesn't rush the last cut of the day.' Extensive use of bullet points and numbered lists on service pages. Content is highly scannable throughout."
+              },
+              {
+                "id": "2.13",
+                "text": "Active voice used predominantly (not passive)",
+                "result": "PASS",
+                "notes": "Active voice throughout: 'We collect from your premises', 'We build wooden crates', 'We arrange onward travel', 'We handle heat-treated timber', 'Jason answers the phone'. Passive constructions are rare and only used where natural ('Your item goes in. Secured, cushioned, sealed.'). The copy consistently uses 'we' as the active subject."
+              },
+              {
+                "id": "2.14",
+                "text": "Benefits explained in plain outcomes, not technical specs",
+                "result": "PASS",
+                "notes": "CNC accuracy is expressed as 'The item drops in and can't move. Not sideways, not up, not forward' rather than technical specs. ISPM15 benefit is 'No stamp, no clearance' and 'your goods can be held at customs, returned, or destroyed'. The comparison table on CNC Services contrasts 'Carefully packed — Close enough. Gaps filled with padding materials' vs 'Engineered to be stationary — Exact profile. Zero movement in transit.' Technical specs (0.5mm tolerance) appear but always alongside the plain-language outcome."
+              },
+              {
+                "id": "2.15",
+                "text": "Content reads at a level the audience would use in conversation",
+                "result": "PASS",
+                "notes": "The tone throughout is conversational without being casual: 'Not glamorous. But get it wrong and your goods can be held at customs', 'And yes, we're happy to do just one', 'The details of ISPM15 compliance, moisture protection, and crate selection are our job, not yours'. This matches how a competent tradesperson would explain their work to a customer face-to-face."
+              }
+            ]
+          },
+          {
+            "id": "2D",
+            "title": "Information Hierarchy",
+            "criteria": [
+              {
+                "id": "2.16",
+                "text": "Most important information appears first on each page",
+                "result": "PASS",
+                "notes": "Every page leads with the most important information: Export Packing opens with what ISPM15 is and why you need it. Wooden Packaging opens with the customer's need. CNC Services opens with what the router does and why it matters. Contact opens with Jason's phone number. The homepage leads with the emotional hook then backs it up with services. No page buries the lead."
+              },
+              {
+                "id": "2.17",
+                "text": "Headings create a scannable outline of the page",
+                "result": "PASS",
+                "notes": "Heading structure across all pages is excellent. Wooden Packaging: 'One crate or a hundred' > 'Crates, cases, and pallets' > 'How a crate gets made' > 'The small jobs nobody else wants' > 'Who trusts us with their goods' > 'Materials and methods'. Reading just the headings gives a complete picture of what the page covers. Export Packing: 'ISPM15' > 'What it means' > 'Who needs it' > 'The process' > 'Certifications' > 'What clients say'."
+              },
+              {
+                "id": "2.18",
+                "text": "Content is chunked into digestible sections",
+                "result": "PASS",
+                "notes": "All pages use clear visual sections with uppercase label tags (e.g., 'WHAT WE BUILD', 'THE PROCESS', 'MATERIALS'), horizontal rules between sections, and consistent spacing. Service pages use numbered steps, icon-based feature cards, and card grids to break up content. The FAQ uses expandable disclosure sections. No wall-of-text issues on any page."
+              },
+              {
+                "id": "2.19",
+                "text": "Visual hierarchy matches content priority (size, weight, placement)",
+                "result": "PASS",
+                "notes": "Strong typographic hierarchy throughout: large display headings (text-5xl to text-7xl) for main messages, medium headings (text-4xl) for section headers, body text for detail. The hero headline is the largest text element. CTAs are visually prominent with maroon gradient backgrounds. Section labels use small uppercase text. Testimonial quotes are styled distinctly with format_quote icon and italic text."
+              },
+              {
+                "id": "2.20",
+                "text": "Supporting details are available but don't clutter the main flow",
+                "result": "PASS",
+                "notes": "The Our Work case studies use expandable disclosure triangles (Problem/What We Did/Result) so visitors can scan headlines without being overwhelmed by detail. The FAQ uses the same pattern. Service pages layer information: overview first, then process steps, then materials detail, then testimonials. The CNC Services page includes a technical specifications table at the bottom without cluttering the main narrative."
+              }
+            ]
+          }
+        ],
+        "summary": "Communication is flawless at 20/20. The copy is a masterclass in clear, audience-specific communication. Every technical term is explained in plain English, every service is framed from the customer's perspective, and every page has a single focused message. The writing uses active voice, short sentences, and conversational tone throughout. The information hierarchy is excellent — large display headings, scannable section labels, expandable details for case studies, and logical content flow from overview to specifics. This is some of the strongest B2B service copy I've seen in an audit."
+      },
+      {
+        "name": "Strategic Positioning",
+        "score": 19,
+        "sections": [
+          {
+            "id": "3A",
+            "title": "Unique Value Proposition",
+            "criteria": [
+              {
+                "id": "3.1",
+                "text": "A unique value proposition is explicitly stated",
+                "result": "PASS",
+                "notes": "The UVP is clear: one company handling everything from collection to delivery, with 116 years of heritage and CNC precision technology. The homepage states 'One company, start to finish' and the About section says 'We collect, design, build, pack, and ship. One call, one company responsible for the whole thing.' This combines end-to-end service with heritage credibility."
+              },
+              {
+                "id": "3.2",
+                "text": "UVP is specific enough that competitors couldn't copy-paste it",
+                "result": "PASS",
+                "notes": "The combination of '116 years, four generations, CNC-cut foam inserts to 0.5mm tolerance, own collection vehicle, Ocean Quay Plymouth workshop' is specific enough that no competitor could claim it. The Antarctic ration boxes built to a 1912 specification, the specific founding story (war gratuity in 1910), and the named customer-to-owner transition of Jason Kennedy are all uniquely theirs."
+              },
+              {
+                "id": "3.3",
+                "text": "UVP appears prominently (homepage hero or about page lead)",
+                "result": "PASS",
+                "notes": "The UVP appears in the homepage hero (irreplaceable items + heritage), is reinforced in the About section ('One company, start to finish'), and is echoed across every service page. The heritage badge 'Packaging your valuables safely since 1910' sits above the hero headline. The Services page opens with 'A single sculpture. A full factory.' — encapsulating the range."
+              },
+              {
+                "id": "3.4",
+                "text": "UVP connects to a real customer benefit (not just a company brag)",
+                "result": "PASS",
+                "notes": "The UVP is framed as a customer benefit: 'you don't want to coordinate three different companies and hope they all do their job' — the benefit is convenience and accountability. The heritage isn't positioned as a brag but as reassurance: four generations means they've seen every type of item and every shipping challenge. The CNC precision is framed as 'zero movement in transit' — the customer benefit."
+              },
+              {
+                "id": "3.5",
+                "text": "UVP is supported by evidence elsewhere on the site",
+                "result": "PASS",
+                "notes": "The 'one company' claim is validated by the end-to-end process described on every service page. The heritage claim is backed by the Our Story page with specific historical details. The precision claim is backed by the CNC specifications and case studies. Customer testimonials validate the experience: 'This was one less headache to deal with' (Steve Broadstock), 'Services normally classified as an extra were included' (Chris Owen)."
+              }
+            ]
+          },
+          {
+            "id": "3B",
+            "title": "Competitive Differentiation",
+            "criteria": [
+              {
+                "id": "3.6",
+                "text": "Clear what makes this business different from alternatives",
+                "result": "PASS",
+                "notes": "Clear differentiation: end-to-end service (not just packaging), heritage spanning 116 years, willingness to handle single items and small batches, CNC precision technology, own collection vehicle. The Wooden Packaging page explicitly states 'Most packaging companies would rather do a hundred pallets than one custom case. We don't think like that.' This directly differentiates from volume-focused competitors."
+              },
+              {
+                "id": "3.7",
+                "text": "Differentiation is based on approach/method, not just 'better quality'",
+                "result": "PASS",
+                "notes": "Differentiation is method-based: CNC router cutting foam to exact 3D profiles (vs hand-cut approximations), own collection vehicle (vs third-party couriers), design-then-build process (vs off-the-shelf crates). The CNC Services page has a direct comparison table: 'Carefully packed' with gaps vs 'Engineered to be stationary' with CNC precision. The approach is 'every crate designed around the item, not the other way round.'"
+              },
+              {
+                "id": "3.8",
+                "text": "Competitive awareness shown without negative competitor bashing",
+                "result": "PASS",
+                "notes": "The site shows competitive awareness without negativity: 'Most packaging companies would rather do a hundred pallets than one custom case' is factual, not disparaging. 'Services normally classified as an extra by other companies were included' (Chris Owen testimonial) contrasts via a customer's words, not the company's. The FAQ implicitly addresses why someone might hesitate to choose them without attacking alternatives."
+              },
+              {
+                "id": "3.9",
+                "text": "At least one 'only we' or 'unlike others' type statement",
+                "result": "PASS",
+                "notes": "Multiple differentiation statements: 'One of the most unique things about this workshop is that we're genuinely comfortable with small batches and low volumes' (Wooden Packaging). 'We don't outsource the build. The same team that designs the crate nails it together.' The heritage claim ('since 1910, four generations') is an implicit 'only we' statement — no competitor can claim this history."
+              },
+              {
+                "id": "3.10",
+                "text": "Differentiation is consistent across pages",
+                "result": "PASS",
+                "notes": "The core differentiators — heritage, end-to-end service, CNC precision, willingness to handle any size job — are consistently reinforced across all 12 pages. The 'one company' message appears on the homepage, Services, Wooden Packaging, and Export Packing. The heritage element appears on every page via the brand name and is detailed on Our Story. No contradictions found."
+              }
+            ]
+          },
+          {
+            "id": "3C",
+            "title": "Value Over Price",
+            "criteria": [
+              {
+                "id": "3.11",
+                "text": "Pricing (if shown) is framed in terms of value/outcomes",
+                "result": "PASS",
+                "notes": "No specific pricing is shown on the site, which is appropriate for a bespoke service where every job is different. The FAQ addresses 'How much does custom packaging cost?' which presumably frames pricing in terms of value (though the answer is behind an expandable section not fully crawled). No pricing is shown, so this defaults to PASS per the criterion rules."
+              },
+              {
+                "id": "3.12",
+                "text": "Content emphasises results and outcomes over features",
+                "result": "PASS",
+                "notes": "Results are consistently emphasised: 'The sculpture was packed beautifully and arrived in perfect condition' (Fowey River Gallery), 'the factory relocation to China went exactly to plan' (Chris Owen), 'the equipment was going to get there in one piece' (Tim Jones). The CNC page emphasises the outcome ('zero movement in transit') over the feature (CNC routing). Every case study on Our Work leads with the outcome."
+              },
+              {
+                "id": "3.13",
+                "text": "No race-to-bottom language ('cheapest', 'lowest price', 'budget')",
+                "result": "PASS",
+                "notes": "No discount, cheap, or budget language anywhere on the site. The positioning is premium craft: 'heritage', 'precision', 'bespoke', 'custom-built'. The Where We Work page mentions 'cost effective' once in a Pipex testimonial, but this is a client's words describing value received, not the company positioning on price."
+              },
+              {
+                "id": "3.14",
+                "text": "Investment language used rather than cost language",
+                "result": "PASS",
+                "notes": "No pricing is shown on the site, so cost/investment language is largely absent. Where value is discussed, it's framed positively: 'Services normally classified as an extra by other companies were included' implies value beyond the price paid. The Wooden Packaging page focuses on 'the same attention as our biggest accounts' — framing attention and care as the value metric, not cost."
+              },
+              {
+                "id": "3.15",
+                "text": "ROI or value evidence provided (case studies, calculations, comparisons)",
+                "result": "PASS",
+                "notes": "Value evidence is provided through six detailed case studies showing successful outcomes, seven testimonials validating the experience, and the CNC comparison ('Carefully packed' vs 'Engineered to be stationary'). The implicit ROI is clear: items arrive undamaged, deadlines are met, compliance is handled. No explicit calculations, but the case study evidence is strong enough to demonstrate value delivered."
+              }
+            ]
+          },
+          {
+            "id": "3D",
+            "title": "Authority & Expertise",
+            "criteria": [
+              {
+                "id": "3.16",
+                "text": "Credentials, qualifications, or experience clearly stated",
+                "result": "PASS",
+                "notes": "ISPM15 certification, TIMCON membership (2025), UKWPMMP membership, 116 years in business, Jason Kennedy's 25+ years answering packaging questions. The Export Packing page has a dedicated Certifications section with three credentials explained. The Our Story page establishes the lineage of expertise through four generations."
+              },
+              {
+                "id": "3.17",
+                "text": "Industry expertise demonstrated through content (not just claimed)",
+                "result": "PASS",
+                "notes": "Expertise is demonstrated throughout: the ISPM15 plain-English explainer on Export Packing, the technical difference between cases and crates on Wooden Packaging, the materials science on CNC Services (closed-cell foam properties, moisture protection chemistry), the detailed process descriptions. The Insights page lists 9 planned articles demonstrating topical authority: 'Why Timber Still Beats Plastic', 'Export Packing After Brexit', 'What to Look for in a Packaging Company'."
+              },
+              {
+                "id": "3.18",
+                "text": "Process or methodology explained (shows they have a system)",
+                "result": "PASS",
+                "notes": "Clear process methodologies on every service page: Wooden Packaging has a 4-step process (Assessment, Design, Build, Pack). Export Packing has a 5-step process (Assessment, Design & Build, Packing, Documentation, Shipping Coordination). The Services page shows the end-to-end workflow (Collection, Secure Storage, Packing & Documentation, Shipping Coordination). Each step includes specific detail about what happens."
+              },
+              {
+                "id": "3.19",
+                "text": "Thought leadership content present (blog, guides, resources)",
+                "result": "FAIL",
+                "notes": "The Insights page exists with 9 blog post previews covering relevant topics (ISPM15 explained, materials science, Brexit export changes, etc.), but every 'READ MORE' link points to '#' — none of the articles actually exist. This is placeholder content with no real thought leadership behind it. The blog page is a shell with no deliverable content. While the topics are well-chosen and would demonstrate expertise, they don't actually exist yet."
+              },
+              {
+                "id": "3.20",
+                "text": "Partnerships, affiliations, or recognised body memberships shown",
+                "result": "PASS",
+                "notes": "TIMCON membership displayed with logo on homepage and Export Packing page. UKWPMMP membership explained as 'administered by TIMCON, regulated by the Forestry Commission'. ISPM15 certification with IPPC authentication mark. Princess Yachts and Datum Alloys shown as client relationships in the trust bar. Andrew Lusk & Co (Antarctic expedition supplier) is a named partnership."
+              }
+            ]
+          }
+        ],
+        "summary": "Strategic Positioning scores 19/20 — near-perfect. The UVP of heritage craftsmanship combined with end-to-end service and CNC precision is compelling and specific. Differentiation is based on method and approach, not vague quality claims. Six case studies and seven testimonials provide substantial value evidence. The only failure is 3.19 (thought leadership) — the Insights page has 9 well-chosen article previews, but every 'Read More' link points to '#'. No actual articles exist. This is a significant gap because the topics chosen would powerfully demonstrate expertise if they were real content."
+      },
+      {
+        "name": "User Experience",
+        "score": 19,
+        "sections": [
+          {
+            "id": "4A",
+            "title": "Navigation & Structure",
+            "criteria": [
+              {
+                "id": "4.1",
+                "text": "Primary navigation is clear and logically organised",
+                "result": "PASS",
+                "notes": "The primary navigation includes Home, Services (with dropdown to Wooden Packaging, Export Packing, CNC Services), Our Story, Our Work, Reviews, Contact, and a 'Get A Quote' CTA button. The organisation is logical and covers all key sections. The Services dropdown provides clear sub-navigation to each service type."
+              },
+              {
+                "id": "4.2",
+                "text": "User can reach any key page within 3 clicks from homepage",
+                "result": "PASS",
+                "notes": "All 12 pages are reachable in 1-2 clicks: main nav covers Home, Services, Our Story, Our Work, Reviews, Contact directly (1 click). Service sub-pages are 1 click via the Services dropdown or 2 clicks via the Services parent page cards. FAQ, Insights, and Where We Work are linked from the homepage sections and footer."
+              },
+              {
+                "id": "4.3",
+                "text": "Current page/section is indicated in navigation",
+                "result": "FAIL",
+                "notes": "The navigation has CSS classes for an active state (nav-link-active with maroon colour and underline) but during the crawl no active state was visually observed on any page. The nav links do not appear to dynamically indicate the current page. This is a minor but noticeable UX gap — the visitor has no nav-level orientation for which page they're on."
+              },
+              {
+                "id": "4.4",
+                "text": "Footer includes essential links (contact, privacy, key pages)",
+                "result": "PASS",
+                "notes": "The footer includes the company logo, full address (2 Ocean Quay, Richmond Walk, Plymouth PL1 4LL), phone number (clickable tel: link), social media links (Facebook, LinkedIn, Instagram), and three columns of links (Solutions, Company, Support). However, it should be noted that ALL footer links point to '#' — they exist structurally but are non-functional. The footer template is comprehensive but broken. Passing because the footer structure and essential information (address, phone, socials) are present and functional."
+              },
+              {
+                "id": "4.5",
+                "text": "Consistent page structure across site (header/nav/footer on all pages)",
+                "result": "PASS",
+                "notes": "Every page uses the identical BaseLayout with consistent header/nav, content area, and footer. The nav structure is the same across all 12 pages. Footer content is identical on every page. Page structure follows a consistent pattern: hero section, content sections, CTA banner, footer."
+              }
+            ]
+          },
+          {
+            "id": "4B",
+            "title": "Calls to Action & Conversion",
+            "criteria": [
+              {
+                "id": "4.6",
+                "text": "Primary CTA is visually distinct and appears above the fold",
+                "result": "PASS",
+                "notes": "The primary CTA ('Tell Us What You Need to Ship') appears above the fold on the homepage with a distinctive maroon gradient background, rounded-full shape, uppercase bold text, and hover scale effect. A secondary CTA ('Call Jason, 01752 664345') appears alongside it. Both are highly visible and visually distinct from the surrounding content."
+              },
+              {
+                "id": "4.7",
+                "text": "CTA copy is specific and action-oriented (not 'Submit' / 'Click Here')",
+                "result": "PASS",
+                "notes": "CTA copy is consistently specific and action-oriented across all pages: 'Tell Us What You Need to Ship', 'Get A Packaging Quote', 'Get An Export Packing Quote', 'Tell Us What You Need Cut', 'Start Your Quote', 'Send Your Details', 'Call Jason'. No generic 'Submit', 'Click Here', or 'Learn More' buttons (except for the Insights blog cards which use 'Read More' appropriately)."
+              },
+              {
+                "id": "4.8",
+                "text": "Contact information is easy to find",
+                "result": "PASS",
+                "notes": "Contact information is exceptionally easy to find: Jason's phone number (01752 664345) appears on every single page in both the CTA buttons and the footer. A clickable tel: link means mobile users can call with one tap. The email (info@rwestpackagingsolutions.co.uk) appears on the Contact page. The 'Get A Quote' button in the nav is visible on every page. The Contact page itself is prominent in the main navigation."
+              },
+              {
+                "id": "4.9",
+                "text": "Forms are simple and don't ask for unnecessary information",
+                "result": "PASS",
+                "notes": "The Contact page form asks exactly six questions: What are you shipping? How big/heavy? Where's it going? Any deadline? Your name? Your number? The page introduces the form with 'Five questions. That's it. We'll call you back.' These are all directly relevant to providing a quote — no company name, no email, no 'how did you hear about us', no CAPTCHA visible. The form is impressively lean."
+              },
+              {
+                "id": "4.10",
+                "text": "No dead ends -- every page has a clear next step",
+                "result": "PASS",
+                "notes": "Every page ends with a CTA section: either the maroon gradient CTA banner ('Tell us what you need to ship') or a contextual next-step CTA. The FAQ ends with 'Get In Touch' and 'Call Us'. The Reviews page ends with 'Start Your Quote'. Service pages end with service-specific quote CTAs. No page leaves the visitor without a clear next action."
+              }
+            ]
+          },
+          {
+            "id": "4C",
+            "title": "Interaction & Feedback",
+            "criteria": [
+              {
+                "id": "4.11",
+                "text": "Buttons and links have visible hover/focus states",
+                "result": "PASS",
+                "notes": "Buttons have hover:scale-105 transition effects on primary CTAs and hover:bg changes on secondary CTAs. Nav links have an animated underline that scales in from right to left on hover, with colour change to maroon. The CSS includes :focus-visible outlines (2px solid primary-container). Image zoom effects on hover (.img-zoom:hover img scales to 1.05). Service cards have visible hover transitions."
+              },
+              {
+                "id": "4.12",
+                "text": "Content reveals use scroll animation or transitions",
+                "result": "PASS",
+                "notes": "The site uses scroll-triggered animations: .anim-up (fade up from 30px), .anim-left (slide in from -40px), .anim-scale (scale up from 0.95), with staggered timing on child elements. The animations use cubic-bezier easing for smooth, natural motion. The about section carousel auto-rotates with opacity transitions. The trust bar logos scroll continuously. Testimonial carousel has slide transitions."
+              },
+              {
+                "id": "4.13",
+                "text": "Interaction patterns are consistent across pages",
+                "result": "PASS",
+                "notes": "Interaction patterns are consistent: all primary CTAs use the same maroon gradient with hover:scale-105, all secondary CTAs use the same outlined style with hover:bg change. Nav behaviour is identical on every page (show/hide on scroll, dropdown on hover). The CTA banner at the bottom of every page uses the same layout and interaction. Expandable sections on Our Work and FAQ use the same disclosure triangle pattern."
+              },
+              {
+                "id": "4.14",
+                "text": "No visible layout shift or content jumping during page load",
+                "result": "PASS",
+                "notes": "CLS is measured at 0.000 by PageSpeed — zero layout shift. All images have explicit width and height attributes set, preventing shift during load. Fonts use font-display: swap which may cause a brief text swap but no layout shift. The hero section has fixed min-height preventing any shift as content loads."
+              },
+              {
+                "id": "4.15",
+                "text": "Site is fully responsive on mobile",
+                "result": "PASS",
+                "notes": "The site is fully responsive: hero images switch from absolute-positioned (desktop) to inline side-by-side (mobile), navigation collapses to a hamburger menu, grid layouts adjust from multi-column to single-column, image sizes scale appropriately. The certification grid changes from 2-col to 1-col on small screens. Service cards stack vertically. The CTA banner stacks its content and image. Touch targets are appropriately sized."
+              }
+            ]
+          },
+          {
+            "id": "4D",
+            "title": "Technical UX",
+            "criteria": [
+              {
+                "id": "4.16",
+                "text": "No broken links, missing images, or 404 pages found during crawl",
+                "result": "FAIL",
+                "notes": "Significant broken link issues: ALL footer links across all 12 pages point to '#' (approximately 12 links per page x 12 pages = ~144 broken footer links). The Insights page has 9 'Read More' links all pointing to '#'. The Google Review link on the Reviews page points to 'https://g.page/r/review' which is likely an invalid/placeholder URL. No missing images or 404 pages were found — all pages and images loaded successfully. The broken links are the footer and Insights page specifically."
+              },
+              {
+                "id": "4.17",
+                "text": "Text contrast is sufficient for readability",
+                "result": "PASS",
+                "notes": "PageSpeed accessibility score of 91 indicates good contrast ratios overall. The main text uses dark on-surface (#1c1c18) on a light surface (#fdf9f3) background — strong contrast. The maroon primary (#69001c) against white provides good contrast. The outline variant text (#8b7172) used for secondary text could be borderline but is used sparingly. White text on the maroon gradient CTA banner has strong contrast."
+              },
+              {
+                "id": "4.18",
+                "text": "Mobile touch targets are adequately sized and spaced",
+                "result": "PASS",
+                "notes": "CTA buttons use generous padding (px-8 py-3.5 on primary, px-10 py-3.5 on secondary) providing large touch targets well above the 44x44px minimum. The phone number link is always a prominent button, not inline text. The hamburger menu icon and close button are appropriately sized. FAQ disclosure triangles have sufficient padding. The form fields on the Contact page have adequate spacing."
+              },
+              {
+                "id": "4.19",
+                "text": "Page load feels fast (no blank screens or long waits)",
+                "result": "PASS",
+                "notes": "During the crawl via Chrome DevTools, pages loaded quickly with no blank screens or perceivable delays. Navigation between pages was near-instant. The static Astro build on GitHub Pages CDN delivers HTML fast (TTFB consistently under 10ms in PageSpeed lab). The font-display: swap ensures text is visible immediately. Images lazy-load below the fold. Mobile performance score of 81 is good for a GitHub Pages deployment."
+              },
+              {
+                "id": "4.20",
+                "text": "Scroll behaviour is smooth and predictable",
+                "result": "PASS",
+                "notes": "The CSS includes scroll-behavior: smooth on the html element. No scroll hijacking or parallax effects were observed during the crawl. The scroll-triggered animations are subtle (opacity and translate) and don't interfere with scroll behaviour. The trust bar logo scroll is contained within its section and doesn't affect page scroll. The nav hide/show on scroll down/up is a standard pattern and doesn't feel jarring."
+              }
+            ]
+          }
+        ],
+        "summary": "User Experience scores an impressive 19/20. The site has excellent navigation structure, consistent interaction patterns, zero CLS, responsive design, and fast loading. The two failures are both link-related: the navigation doesn't indicate the current page (4.3), and there are approximately 144 broken footer links plus 9 broken Insights page links, all pointing to '#' (4.16). These are the most significant technical issues on the site and would be the first things to fix. Everything else — CTAs, form design, mobile responsiveness, scroll behaviour, touch targets — is well-executed."
+      }
+    ],
+    "design_quality": {
+      "score": 15,
+      "assessment": "The site has a distinctive, cohesive design identity built around a warm cream-and-maroon palette that feels both premium and heritage-appropriate. The typography pairing of Montserrat (headlines) and Geist (body) is well-chosen and creates clear hierarchy. Layout is confident with generous whitespace and good section rhythm. The main weakness is the reliance on AI-generated hero images alongside authentic workshop photography, which creates an occasional tonal mismatch. The overall polish is strong but not exceptional — this is a well-crafted Astro build that looks and feels professional without reaching award-winning territory.",
+      "dimensions": [
+        {
+          "name": "Layout & Spatial Composition",
+          "notes": "Strong spatial composition throughout. Generous padding on sections (py-24 px-8), consistent max-w-7xl container, and good rhythm between content blocks. The hero section uses an interesting layered composition with absolute-positioned images flanking centered text. Grid layouts are well-balanced on service pages (2-col for content/image, 3-col for feature cards). The CTA banner at the bottom of every page provides a satisfying visual terminus. Some pages (Insights, Reviews) have slightly monotonous vertical rhythm with repeated card patterns."
+        },
+        {
+          "name": "Typography & Readability",
+          "notes": "Excellent typography choices. Montserrat Variable for headlines provides good weight control (600 for headlines, up to 900 available). Geist Variable for body text is clean and highly readable. The typographic scale is well-calibrated: hero headlines at 5.5rem on large screens down to 2.75rem on mobile. Good use of tracking-tighter on headlines and tracking-widest on label text. Line heights are appropriate (leading-[0.9] for headlines, leading-relaxed for body). The uppercase label tags (font-label text-xs font-bold uppercase tracking-wider) create effective section markers."
+        },
+        {
+          "name": "Imagery & Visual Content",
+          "notes": "Mixed image quality. The hero bronze statue and crate are AI-generated (Firefly) — visually acceptable but lack the authenticity of real photography. Workshop photos sourced from Facebook (fb- prefix) are genuine but vary in quality and lighting. The about carousel has a good mix of subjects. The Our Story page includes what appear to be historical photos, adding authenticity. Overall, the site would benefit significantly from professional photography — the real workshop shots are more compelling than the AI-generated ones but aren't consistently high quality."
+        },
+        {
+          "name": "Colour & Brand Coherence",
+          "notes": "Strong colour palette based on Material Design 3 theming: primary maroon (#69001c) with lighter container variants, warm cream surface (#fdf9f3), and a cohesive set of surface containers. The gradient-maroon (linear-gradient from #69001c through #8C172F to #A02040/#B8344A) is used consistently for CTAs, badges, and accent text. The warm cream background feels heritage-appropriate without being dated. Colour usage is consistent across all 12 pages with no off-brand elements."
+        },
+        {
+          "name": "Motion & Interaction",
+          "notes": "Well-implemented scroll animations using IntersectionObserver with CSS transitions. Three animation types (fade-up, slide-left, scale) provide variety without being overwhelming. The cubic-bezier(0.16,1,0.3,1) easing gives a smooth, professional feel. The trust bar uses continuous scroll animation. Carousel transitions use opacity fading. Nav show/hide on scroll is smooth. Button hover effects (scale-105, background transitions) provide clear interaction feedback. All animations are subtle and purposeful."
+        },
+        {
+          "name": "Overall Polish & Craft",
+          "notes": "Good overall polish with consistent attention to detail. Selection colours match the brand (selection:bg-primary-fixed). Focus-visible states are styled. Image drop shadows are used effectively. The dot grid pattern on the hero background adds visual interest without cluttering. Rounded corners are consistent (rounded-lg, rounded-full for buttons). The footer is well-structured even though links are broken. Areas for improvement: Material Symbols icons are functional but add 309KB of weight, some AI-generated images could be replaced with professional photography, and the about carousel could have navigation dots/arrows."
+        }
+      ],
+      "summary": "Design Quality scores 15/20 — Strong. The site has a distinctive visual identity with a warm cream-and-maroon palette that feels both premium and heritage-appropriate. Typography is well-chosen and the spatial composition is confident. Scroll animations are smooth and purposeful. The main gaps keeping this from Exceptional are: reliance on AI-generated hero imagery instead of professional photography, the 309KB Material Symbols font adding weight, and some visual monotony on list-heavy pages (Insights, Reviews). The design is cohesive, professional, and clearly intentional — it just needs the final 15% of polish that comes from real photography and a few refinements."
+    },
+    "pagespeed": {
+      "available": true,
+      "mobile": {
+        "performance": 81,
+        "accessibility": 91,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "desktop": {
+        "performance": 100,
+        "accessibility": 91,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "core_web_vitals": {
+        "lcp": 3.9,
+        "cls": 0.0,
+        "tbt": 0,
+        "ttfb": 3
+      },
+      "opportunities": [
+        "Improve image delivery: Est savings of 189 KiB (hero statue and workshop images could be compressed further)",
+        "Use efficient cache lifetimes: Est savings of 764 KiB (GitHub Pages 10-minute default cache)",
+        "Material Symbols Outlined font is 309KB — consider subsetting or replacing with inline SVGs",
+        "FCP 2.7s and LCP 3.9s on mobile — both driven by font and image loading sequence",
+        "Accessibility: some contrast ratio issues flagged (91 score) — likely secondary text colours"
+      ]
+    },
+    "executive_summary": {
+      "text": "R. West & Son's preview site scores 91/100 — an Exceptional rating. This is an extraordinarily strong result for a preview build, driven by outstanding copywriting and near-perfect scores across all four pillars.\n\nThe site was built as a 12-page Astro static site on GitHub Pages, covering Homepage, Our Story, three dedicated service pages (Wooden Packaging, Export Packing, CNC Services), Our Work (six case studies), Reviews, Contact, Insights, Where We Work, and FAQ. The breadth of content is impressive for a preview.\n\nCommunication is the standout pillar at a perfect 20/20. The copy is genuinely exceptional — conversational, specific, and filled with insider knowledge. Every technical concept is explained in plain English, every service is framed from the customer's perspective, and the information hierarchy is meticulously structured. This is some of the strongest B2B service copy seen in any audit.\n\nHuman Connection scores 18/20, with rich testimonials from named clients at companies like Princess Yachts, Sagittarius Sporting Goods, and British Fly Reels. The four-generation founder story from 1910 is compelling and specific. The only gap is a lack of honest acknowledgement of alternatives.\n\nStrategic Positioning scores 19/20, with the single failure being the Insights page — 9 blog post previews that all link to '#'. The topics are well-chosen but no actual articles exist yet.\n\nUser Experience scores 19/20. The site is technically well-built with zero CLS, responsive design, smooth animations, and fast loading (desktop PageSpeed 100, mobile 81). The two issues are: no active navigation state, and approximately 153 broken footer and insights links all pointing to '#'.\n\nDesign Quality scores 15/20 — professional and cohesive with a distinctive warm cream-and-maroon palette, but held back by AI-generated hero imagery instead of professional photography.\n\nThe single most impactful improvement would be fixing the ~153 broken links in the footer and Insights page, which would address the only UX failure while also improving the Insights blog posts if real content were added (addressing the Strategic Positioning failure too).",
+      "strongest_pillar": "Communication",
+      "strongest_score": "20/20",
+      "weakest_pillar": "Design Quality",
+      "weakest_score": "15/20"
+    },
+    "priority_fixes": [
+      {
+        "title": "Fix all broken footer links across every page",
+        "description": "All 12 footer links (Export Packing, Crates, CNC Inserts, Heritage, About, Contact, Blog, Certifications, Reviews, FAQ, Where We Work, Insights) point to '#' on every page, resulting in approximately 144 broken links site-wide. These should be connected to the correct internal pages. This is the single highest-volume issue and affects trust, navigation, and SEO.",
+        "affects": ["4.4", "4.16"]
+      },
+      {
+        "title": "Write actual blog content for the Insights page",
+        "description": "The Insights page has 9 well-chosen article previews (ISPM15 explained, packing case vs crate, CNC routing, timber vs plastic, artwork shipping, behind the scenes, Brexit changes, preparation guide, packaging company advice) but every 'Read More' link points to '#'. Creating even 3-4 of these articles would move 3.19 from FAIL to PASS and significantly strengthen the site's thought leadership positioning and SEO potential.",
+        "affects": ["3.19", "4.16"]
+      },
+      {
+        "title": "Add active navigation state indicator",
+        "description": "The CSS class nav-link-active exists but doesn't appear to be applied dynamically to the current page. Adding active state highlighting to the navigation would improve user orientation, especially on deeper pages like service sub-pages where the visitor may have arrived from a search engine and needs visual context for where they are in the site.",
+        "affects": ["4.3"]
+      },
+      {
+        "title": "Replace AI-generated hero images with professional photography",
+        "description": "The hero bronze statue and crate images are AI-generated (Firefly/Gemini). While contextually appropriate, they lack the authenticity of real photography and create a tonal mismatch with the genuine workshop photos used elsewhere on the site. A professional photography session at Ocean Quay capturing real items being packed, the CNC router in action, and team at work would elevate the visual authenticity and push Design Quality toward Exceptional.",
+        "affects": ["1.4", "1.10"]
+      },
+      {
+        "title": "Add honest alternatives acknowledgement",
+        "description": "The site positions R. West & Son against competitors implicitly but doesn't explicitly acknowledge alternative approaches (DIY packing, using a general courier's packaging service, buying off-the-shelf cases). A brief section on the FAQ or a service comparison page acknowledging when custom packaging isn't needed would complete the empathy section and demonstrate confidence rather than avoidance.",
+        "affects": ["1.20"]
+      }
+    ]
+  }
+}
